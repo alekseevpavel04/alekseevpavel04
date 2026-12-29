@@ -1,8 +1,8 @@
 # Pavel Alekseev
 
-**Junior ML / LLM Engineer · HSE MSc in Machine Learning (with honours)**
+**ML / LLM Engineer · HSE MSc in Machine Learning (with honours)**
 
-I build ML and LLM applications end to end: data, training, evaluation and a service around the model. My background combines machine learning and finance: MSc in Machine Learning at HSE and MSc in Financial Economics at HSE ICEF. Most of it is public: a self-updating radar of the Russian IT job market with a fine-tuned Qwen3-1.7B, and a retrieval benchmark with a fine-tuned embedding model for Russian law, models and datasets on Hugging Face. Open to remote roles.
+I build ML and LLM applications end to end: data, training, evaluation and a service around the model. My background combines machine learning and finance: MSc in Machine Learning at HSE and MSc in Financial Economics at HSE ICEF.
 
 ## Projects
 
